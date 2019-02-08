@@ -22,6 +22,6 @@
 ### Use Giveth Vault?
 ### TCR to approve applicants
 * See Meetup App's TCR bullet
-### Opt-in automated donation (1337 subscription) per meetup
+### Opt-in automated donation (EIP-1337 subscription) per meetup
 * Choose what % of donation goes to what scholarships
 * Follow where your donations go and scholarship progress/milestonesestones
